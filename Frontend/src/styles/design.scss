@@ -1,0 +1,47 @@
+// design.scss - centralized design tokens (colors, spacing, shadows)
+:root {
+  /* New color palette: Teal & Coral accents */
+  --color-primary: #0d9488; /* teal */
+  --color-primary-600: #0f766e;
+  --color-primary-300: #5eead4;
+  --color-accent: #fb7185; /* coral */
+  --color-accent-700: #ef4444;
+
+  /* Neutrals */
+  --color-bg: #f7fafc;
+  --color-surface: #ffffff;
+  --color-muted: #64748b;
+  --color-text: #0f172a;
+  --color-border: #e6eef0;
+
+  /* Status */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  /* Shadows & radii */
+  --shadow-sm: 0 4px 12px rgba(2,6,23,0.06);
+  --shadow-md: 0 12px 30px rgba(2,6,23,0.08);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Spacing scale */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+}
+
+/* Utility helper for visually-hidden text (accessibility) */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
